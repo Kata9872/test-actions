@@ -1,0 +1,15 @@
+name: my first action
+
+on:
+  push:
+    branshes:
+      - main
+
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say hello
+        run: echo "Hello world!"
+      - name: What time is it now?
+        run: date
